@@ -1,11 +1,25 @@
 {
-  "name": "lavish-website",
+  "name": "lavish",
   "private": true,
-  "description": "The Lavish Restaurant website. The app lives in ./lavish; these scripts run it from this folder.",
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "setup": "npm --prefix lavish install",
-    "dev": "npm --prefix lavish run dev",
-    "build": "npm --prefix lavish run build",
-    "preview": "npm --prefix lavish run preview"
+    "start": "npm install && vite --port 5173 --open",
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.70.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "oxlint": "^1.90.0",
+    "vite": "^8.3.6"
   }
 }
