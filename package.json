@@ -1,0 +1,11 @@
+{
+  "name": "lavish-website",
+  "private": true,
+  "description": "The Lavish Restaurant website. The app lives in ./lavish; these scripts run it from this folder.",
+  "scripts": {
+    "setup": "npm --prefix lavish install",
+    "dev": "npm --prefix lavish run dev",
+    "build": "npm --prefix lavish run build",
+    "preview": "npm --prefix lavish run preview"
+  }
+}

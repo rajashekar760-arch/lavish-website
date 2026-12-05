@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thelavish-karimnagar.netlify.app/sitemap.xml
